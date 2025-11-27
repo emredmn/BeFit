@@ -1,0 +1,551 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\views\\exercisetypes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\views\\exercisetypes\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\models\\trainingsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\models\\trainingsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\models\\trainingexercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\models\\trainingexercise.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\models\\exercisetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\models\\exercisetype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\models\\exercisestats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\models\\exercisestats.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\models\\errorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\models\\dtos\\exercisetypedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\models\\dtos\\exercisetypedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\models\\dtos\\trainingsessiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\models\\dtos\\trainingsessiondto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\models\\dtos\\trainingexercisedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\models\\dtos\\trainingexercisedto.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\migrations\\applicationdbcontextmodelsnapshot.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\migrations\\20251126074350_adduseridtotrainingsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\migrations\\20251126074350_adduseridtotrainingsession.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\migrations\\20251106235256_initialize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\migrations\\20251106235256_initialize.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\extensions\\mappingextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\extensions\\mappingextensions.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\data\\applicationdbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\controllers\\trainingsessionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\controllers\\trainingsessionscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\controllers\\trainingexercisescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\controllers\\trainingexercisescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\controllers\\statscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\controllers\\statscontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\controllers\\homecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\controllers\\exercisetypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\controllers\\exercisetypescontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\appsettings.json||{90A6B3A7-C1A3-4009-A288-E2FF89E96FA0}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\views\\_viewstart.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\views\\_viewimports.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\views\\trainingsessions\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\views\\trainingsessions\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\views\\trainingsessions\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\views\\trainingsessions\\edit.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\views\\trainingsessions\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\views\\trainingsessions\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\views\\trainingexercises\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\views\\trainingexercises\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\views\\trainingexercises\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\views\\trainingexercises\\create.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\views\\stats\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\views\\stats\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\views\\home\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|c:\\users\\emre\\desktop\\befit-master\\befit-master\\befit\\views\\exercisetypes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}",
+      "RelativeMoniker": "D:0:0:{CB8BFA14-A3F9-4379-A9CE-B7B5D692609C}|BeFit\\BeFit.csproj|solutionrelative:befit\\views\\exercisetypes\\index.cshtml||{40D31677-CBC0-4297-A9EF-89D907823A98}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 9,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:128:0:{75188d03-9892-4ae2-abf1-207126247ce5}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "ExerciseTypeDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Models\\DTOs\\ExerciseTypeDTO.cs",
+              "RelativeDocumentMoniker": "BeFit\\Models\\DTOs\\ExerciseTypeDTO.cs",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Models\\DTOs\\ExerciseTypeDTO.cs",
+              "RelativeToolTip": "BeFit\\Models\\DTOs\\ExerciseTypeDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T18:18:44.6Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "TrainingExerciseDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Models\\DTOs\\TrainingExerciseDTO.cs",
+              "RelativeDocumentMoniker": "BeFit\\Models\\DTOs\\TrainingExerciseDTO.cs",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Models\\DTOs\\TrainingExerciseDTO.cs",
+              "RelativeToolTip": "BeFit\\Models\\DTOs\\TrainingExerciseDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAB0AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T18:18:46.44Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "TrainingSessionDTO.cs",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Models\\DTOs\\TrainingSessionDTO.cs",
+              "RelativeDocumentMoniker": "BeFit\\Models\\DTOs\\TrainingSessionDTO.cs",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Models\\DTOs\\TrainingSessionDTO.cs",
+              "RelativeToolTip": "BeFit\\Models\\DTOs\\TrainingSessionDTO.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAvAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T18:20:46.409Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "ErrorViewModel.cs",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Models\\ErrorViewModel.cs",
+              "RelativeDocumentMoniker": "BeFit\\Models\\ErrorViewModel.cs",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Models\\ErrorViewModel.cs",
+              "RelativeToolTip": "BeFit\\Models\\ErrorViewModel.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T18:20:59.052Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "ExerciseStats.cs",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Models\\ExerciseStats.cs",
+              "RelativeDocumentMoniker": "BeFit\\Models\\ExerciseStats.cs",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Models\\ExerciseStats.cs",
+              "RelativeToolTip": "BeFit\\Models\\ExerciseStats.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T18:21:02.819Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExerciseType.cs",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Models\\ExerciseType.cs",
+              "RelativeDocumentMoniker": "BeFit\\Models\\ExerciseType.cs",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Models\\ExerciseType.cs*",
+              "RelativeToolTip": "BeFit\\Models\\ExerciseType.cs*",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAsAAAAaAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T18:21:05.054Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "TrainingExercise.cs",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Models\\TrainingExercise.cs",
+              "RelativeDocumentMoniker": "BeFit\\Models\\TrainingExercise.cs",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Models\\TrainingExercise.cs",
+              "RelativeToolTip": "BeFit\\Models\\TrainingExercise.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T18:21:10.057Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "TrainingSession.cs",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Models\\TrainingSession.cs",
+              "RelativeDocumentMoniker": "BeFit\\Models\\TrainingSession.cs",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Models\\TrainingSession.cs",
+              "RelativeToolTip": "BeFit\\Models\\TrainingSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T18:21:13.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Views\\ExerciseTypes\\Create.cshtml",
+              "RelativeDocumentMoniker": "BeFit\\Views\\ExerciseTypes\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Views\\ExerciseTypes\\Create.cshtml",
+              "RelativeToolTip": "BeFit\\Views\\ExerciseTypes\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABMAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T18:21:16.845Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "ApplicationDbContextModelSnapshot.cs",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeDocumentMoniker": "BeFit\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "RelativeToolTip": "BeFit\\Migrations\\ApplicationDbContextModelSnapshot.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T18:18:39.399Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "20251126074350_AddUserIdToTrainingSession.cs",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Migrations\\20251126074350_AddUserIdToTrainingSession.cs",
+              "RelativeDocumentMoniker": "BeFit\\Migrations\\20251126074350_AddUserIdToTrainingSession.cs",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Migrations\\20251126074350_AddUserIdToTrainingSession.cs",
+              "RelativeToolTip": "BeFit\\Migrations\\20251126074350_AddUserIdToTrainingSession.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T18:23:12.428Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "MappingExtensions.cs",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Extensions\\MappingExtensions.cs",
+              "RelativeDocumentMoniker": "BeFit\\Extensions\\MappingExtensions.cs",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Extensions\\MappingExtensions.cs",
+              "RelativeToolTip": "BeFit\\Extensions\\MappingExtensions.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T18:18:29.747Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "ApplicationDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Data\\ApplicationDbContext.cs",
+              "RelativeDocumentMoniker": "BeFit\\Data\\ApplicationDbContext.cs",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Data\\ApplicationDbContext.cs",
+              "RelativeToolTip": "BeFit\\Data\\ApplicationDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T18:18:26.495Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "TrainingSessionsController.cs",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Controllers\\TrainingSessionsController.cs",
+              "RelativeDocumentMoniker": "BeFit\\Controllers\\TrainingSessionsController.cs",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Controllers\\TrainingSessionsController.cs*",
+              "RelativeToolTip": "BeFit\\Controllers\\TrainingSessionsController.cs*",
+              "ViewState": "AgIAAJsAAAAAAAAAAAAAwF8AAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T18:18:08.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "TrainingExercisesController.cs",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Controllers\\TrainingExercisesController.cs",
+              "RelativeDocumentMoniker": "BeFit\\Controllers\\TrainingExercisesController.cs",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Controllers\\TrainingExercisesController.cs",
+              "RelativeToolTip": "BeFit\\Controllers\\TrainingExercisesController.cs",
+              "ViewState": "AgIAABkAAAAAAAAAAAAgwLUAAAAiAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T18:16:57.841Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "StatsController.cs",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Controllers\\StatsController.cs",
+              "RelativeDocumentMoniker": "BeFit\\Controllers\\StatsController.cs",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Controllers\\StatsController.cs",
+              "RelativeToolTip": "BeFit\\Controllers\\StatsController.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAA1wAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T18:16:55.851Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "HomeController.cs",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Controllers\\HomeController.cs",
+              "RelativeDocumentMoniker": "BeFit\\Controllers\\HomeController.cs",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Controllers\\HomeController.cs",
+              "RelativeToolTip": "BeFit\\Controllers\\HomeController.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T18:16:53.605Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "20251106235256_Initialize.cs",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Migrations\\20251106235256_Initialize.cs",
+              "RelativeDocumentMoniker": "BeFit\\Migrations\\20251106235256_Initialize.cs",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Migrations\\20251106235256_Initialize.cs",
+              "RelativeToolTip": "BeFit\\Migrations\\20251106235256_Initialize.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T18:18:33.63Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "ExerciseTypesController.cs",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Controllers\\ExerciseTypesController.cs",
+              "RelativeDocumentMoniker": "BeFit\\Controllers\\ExerciseTypesController.cs",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Controllers\\ExerciseTypesController.cs",
+              "RelativeToolTip": "BeFit\\Controllers\\ExerciseTypesController.cs",
+              "ViewState": "AgIAAHEAAAAAAAAAAAAuwKIAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T18:16:20.767Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Program.cs",
+              "RelativeDocumentMoniker": "BeFit\\Program.cs",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Program.cs",
+              "RelativeToolTip": "BeFit\\Program.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAAABUAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-11-27T18:13:53.625Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "appsettings.json",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\appsettings.json",
+              "RelativeDocumentMoniker": "BeFit\\appsettings.json",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\appsettings.json",
+              "RelativeToolTip": "BeFit\\appsettings.json",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001642|",
+              "WhenOpened": "2025-11-27T18:22:37.508Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "_ViewStart.cshtml",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Views\\_ViewStart.cshtml",
+              "RelativeDocumentMoniker": "BeFit\\Views\\_ViewStart.cshtml",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Views\\_ViewStart.cshtml",
+              "RelativeToolTip": "BeFit\\Views\\_ViewStart.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T18:22:34.003Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "_ViewImports.cshtml",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Views\\_ViewImports.cshtml",
+              "RelativeDocumentMoniker": "BeFit\\Views\\_ViewImports.cshtml",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Views\\_ViewImports.cshtml",
+              "RelativeToolTip": "BeFit\\Views\\_ViewImports.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T18:22:33.076Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Views\\TrainingSessions\\Index.cshtml",
+              "RelativeDocumentMoniker": "BeFit\\Views\\TrainingSessions\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Views\\TrainingSessions\\Index.cshtml",
+              "RelativeToolTip": "BeFit\\Views\\TrainingSessions\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T18:22:31.412Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "Edit.cshtml",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Views\\TrainingSessions\\Edit.cshtml",
+              "RelativeDocumentMoniker": "BeFit\\Views\\TrainingSessions\\Edit.cshtml",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Views\\TrainingSessions\\Edit.cshtml",
+              "RelativeToolTip": "BeFit\\Views\\TrainingSessions\\Edit.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T18:22:30.448Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Views\\TrainingSessions\\Create.cshtml",
+              "RelativeDocumentMoniker": "BeFit\\Views\\TrainingSessions\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Views\\TrainingSessions\\Create.cshtml",
+              "RelativeToolTip": "BeFit\\Views\\TrainingSessions\\Create.cshtml",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T18:22:28.138Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Views\\TrainingExercises\\Index.cshtml",
+              "RelativeDocumentMoniker": "BeFit\\Views\\TrainingExercises\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Views\\TrainingExercises\\Index.cshtml",
+              "RelativeToolTip": "BeFit\\Views\\TrainingExercises\\Index.cshtml",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T18:22:22.642Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "Create.cshtml",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Views\\TrainingExercises\\Create.cshtml",
+              "RelativeDocumentMoniker": "BeFit\\Views\\TrainingExercises\\Create.cshtml",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Views\\TrainingExercises\\Create.cshtml",
+              "RelativeToolTip": "BeFit\\Views\\TrainingExercises\\Create.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T18:21:30.082Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Views\\Stats\\Index.cshtml",
+              "RelativeDocumentMoniker": "BeFit\\Views\\Stats\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Views\\Stats\\Index.cshtml",
+              "RelativeToolTip": "BeFit\\Views\\Stats\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T18:21:33.292Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Views\\Home\\Index.cshtml",
+              "RelativeDocumentMoniker": "BeFit\\Views\\Home\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Views\\Home\\Index.cshtml",
+              "RelativeToolTip": "BeFit\\Views\\Home\\Index.cshtml",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T18:21:27.162Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "Index.cshtml",
+              "DocumentMoniker": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Views\\ExerciseTypes\\Index.cshtml",
+              "RelativeDocumentMoniker": "BeFit\\Views\\ExerciseTypes\\Index.cshtml",
+              "ToolTip": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\Views\\ExerciseTypes\\Index.cshtml",
+              "RelativeToolTip": "BeFit\\Views\\ExerciseTypes\\Index.cshtml",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000759|",
+              "WhenOpened": "2025-11-27T18:21:23.275Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

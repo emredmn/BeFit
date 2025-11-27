@@ -1,0 +1,27 @@
+﻿@model IEnumerable<dynamic>
+
+<h2>Exercise Statistics (Last 4 Weeks)</h2>
+
+<table class="table">
+    <thead>
+        <tr>
+            <th>Exercise Name</th>
+            <th>Count</th>
+            <th>Total Reps</th>
+            <th>Average Load</th>
+            <th>Max Load</th>
+        </tr>
+    </thead>
+    <tbody>
+        @foreach (var stat in Model)
+        {
+            <tr>
+                <td>@stat.ExerciseName</td>
+                <td>@stat.Count</td>
+                <td>@stat.TotalReps</td>
+                <td>@stat.AvgLoad</td>
+                <td>@stat.MaxLoad</td>
+            </tr>
+        }
+    </tbody>
+</table>
