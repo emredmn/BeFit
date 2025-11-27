@@ -8534,11 +8534,11 @@
   "project": {
     "version": "1.0.0",
     "restore": {
-      "projectUniqueName": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\BeFit.csproj",
+      "projectUniqueName": "C:\\Users\\Emre\\Documents\\GitHub\\BeFit\\BeFit\\BeFit.csproj",
       "projectName": "BeFit",
-      "projectPath": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\BeFit.csproj",
+      "projectPath": "C:\\Users\\Emre\\Documents\\GitHub\\BeFit\\BeFit\\BeFit.csproj",
       "packagesPath": "C:\\Users\\Emre\\.nuget\\packages\\",
-      "outputPath": "C:\\Users\\Emre\\Desktop\\BeFit-master\\BeFit-master\\BeFit\\obj\\",
+      "outputPath": "C:\\Users\\Emre\\Documents\\GitHub\\BeFit\\BeFit\\obj\\",
       "projectStyle": "PackageReference",
       "fallbackFolders": [
         "C:\\Program Files (x86)\\Microsoft Visual Studio\\Shared\\NuGetPackages"

@@ -17,133 +17,133 @@ build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property._SupportedPlatformList = Linux,macOS,Windows
 build_property.RootNamespace = BeFit
 build_property.RootNamespace = BeFit
-build_property.ProjectDir = C:\Users\Emre\Desktop\BeFit-master\BeFit-master\BeFit\
+build_property.ProjectDir = C:\Users\Emre\Documents\GitHub\BeFit\BeFit\
 build_property.EnableComHosting = 
 build_property.EnableGeneratedComInterfaceComImportInterop = 
 build_property.RazorLangVersion = 8.0
 build_property.SupportLocalizedComponentNames = 
 build_property.GenerateRazorMetadataSourceChecksumAttributes = 
-build_property.MSBuildProjectDirectory = C:\Users\Emre\Desktop\BeFit-master\BeFit-master\BeFit
+build_property.MSBuildProjectDirectory = C:\Users\Emre\Documents\GitHub\BeFit\BeFit
 build_property._RazorSourceGeneratorDebug = 
 build_property.EffectiveAnalysisLevelStyle = 8.0
 build_property.EnableCodeStyleSeverity = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Areas/Identity/Pages/Account/Login.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Areas/Identity/Pages/Account/Login.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxMb2dpbi5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Areas/Identity/Pages/Account/Register.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Areas/Identity/Pages/Account/Register.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxSZWdpc3Rlci5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Areas/Identity/Pages/Account/_ViewImports.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Areas/Identity/Pages/Account/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcQWNjb3VudFxfVmlld0ltcG9ydHMuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Areas/Identity/Pages/_ValidationScriptsPartial.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Areas/Identity/Pages/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcX1ZhbGlkYXRpb25TY3JpcHRzUGFydGlhbC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Areas/Identity/Pages/_ViewImports.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Areas/Identity/Pages/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Areas/Identity/Pages/_ViewStart.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Areas/Identity/Pages/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = QXJlYXNcSWRlbnRpdHlcUGFnZXNcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Views/ExerciseTypes/Create.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Views/ExerciseTypes/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRXhlcmNpc2VUeXBlc1xDcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Views/ExerciseTypes/Delete.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Views/ExerciseTypes/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRXhlcmNpc2VUeXBlc1xEZWxldGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Views/ExerciseTypes/Details.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Views/ExerciseTypes/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRXhlcmNpc2VUeXBlc1xEZXRhaWxzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Views/ExerciseTypes/Edit.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Views/ExerciseTypes/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRXhlcmNpc2VUeXBlc1xFZGl0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Views/ExerciseTypes/Index.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Views/ExerciseTypes/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcRXhlcmNpc2VUeXBlc1xJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Views/Home/Index.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Views/Home/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Views/Home/Privacy.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Views/Home/Privacy.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcSG9tZVxQcml2YWN5LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Views/Shared/Error.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Views/Shared/Error.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXEVycm9yLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Views/Shared/_LoginPartial.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Views/Shared/_LoginPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9Mb2dpblBhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Views/Shared/_ValidationScriptsPartial.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Views/Shared/_ValidationScriptsPartial.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9WYWxpZGF0aW9uU2NyaXB0c1BhcnRpYWwuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Views/Stats/Index.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Views/Stats/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU3RhdHNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Views/TrainingExercises/Create.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Views/TrainingExercises/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhaW5pbmdFeGVyY2lzZXNcQ3JlYXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Views/TrainingExercises/Delete.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Views/TrainingExercises/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhaW5pbmdFeGVyY2lzZXNcRGVsZXRlLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Views/TrainingExercises/Details.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Views/TrainingExercises/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhaW5pbmdFeGVyY2lzZXNcRGV0YWlscy5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Views/TrainingExercises/Edit.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Views/TrainingExercises/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhaW5pbmdFeGVyY2lzZXNcRWRpdC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Views/TrainingExercises/Index.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Views/TrainingExercises/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhaW5pbmdFeGVyY2lzZXNcSW5kZXguY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Views/TrainingSessions/Create.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Views/TrainingSessions/Create.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhaW5pbmdTZXNzaW9uc1xDcmVhdGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Views/TrainingSessions/Delete.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Views/TrainingSessions/Delete.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhaW5pbmdTZXNzaW9uc1xEZWxldGUuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Views/TrainingSessions/Details.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Views/TrainingSessions/Details.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhaW5pbmdTZXNzaW9uc1xEZXRhaWxzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Views/TrainingSessions/Edit.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Views/TrainingSessions/Edit.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhaW5pbmdTZXNzaW9uc1xFZGl0LmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Views/TrainingSessions/Index.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Views/TrainingSessions/Index.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcVHJhaW5pbmdTZXNzaW9uc1xJbmRleC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Views/_ViewImports.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Views/_ViewImports.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdJbXBvcnRzLmNzaHRtbA==
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Views/_ViewStart.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Views/_ViewStart.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcX1ZpZXdTdGFydC5jc2h0bWw=
 build_metadata.AdditionalFiles.CssScope = 
 
-[C:/Users/Emre/Desktop/BeFit-master/BeFit-master/BeFit/Views/Shared/_Layout.cshtml]
+[C:/Users/Emre/Documents/GitHub/BeFit/BeFit/Views/Shared/_Layout.cshtml]
 build_metadata.AdditionalFiles.TargetPath = Vmlld3NcU2hhcmVkXF9MYXlvdXQuY3NodG1s
 build_metadata.AdditionalFiles.CssScope = b-e9mejff08s
